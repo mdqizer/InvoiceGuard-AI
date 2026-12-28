@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+.vscode/
+data/*.db
+uploads/*
+!uploads/test_invoices/
+!uploads/test_invoices/*.pdf
+.pytest_cache/
+.coverage
